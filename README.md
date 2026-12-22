@@ -134,3 +134,7 @@ A reboot may be needed for macOS to forget the extension.
 The design follows Apple's sample
 [Creating a camera extension with Core Media I/O](https://developer.apple.com/documentation/coremediaio/creating-a-camera-extension-with-core-media-i-o)
 (WWDC22 session 10022) and [ldenoue/cameraextension](https://github.com/ldenoue/cameraextension).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
