@@ -1,0 +1,7 @@
+# build output
+build/
+HP5MPHD.app/
+hpcam-offline
+SHA256SUMS
+.DS_Store
+*.orig
